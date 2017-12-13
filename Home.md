@@ -1,5 +1,6 @@
 - [【Mac】シングルクォートやダブルクォートが勝手に変換されるのを防ぐ方法 ](http://egg-is-world.com/2016/01/31/mac-single-double-quotes/)
 - [karabiner](https://rcmdnk.com/blog/2017/08/25/computer-mac-karabiner/)
+- [プラグイン30](http://d.hatena.ne.jp/vimtaku/20121117/1353138802)
 - [vim-polyglot](https://github.com/sheerun/vim-polyglot)
 - [php](https://qiita.com/halt/items/35bf79bc8f959a15c4f3)
 - [php](https://qiita.com/soramugi/items/7014c866b705e2cd0b95)
